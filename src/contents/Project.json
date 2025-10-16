@@ -1,0 +1,102 @@
+[
+  {
+    "slug": "url-shortener",
+    "title": "URL Shortener",
+    "summary": "JWT-auth React + Spring Boot service with Docker, MySQL, and Render deployment.",
+    "tags": ["React", "Spring Boot", "Docker", "MySQL"],
+    "links": {
+      "demo": "https://shortmedot.netlify.app/",
+      "code": "https://github.com/you/url-shortener"
+    },
+    "highlights": [
+      "3h JWT rotation and CORS-hardened API gateway",
+      "Deployed on Render with Docker; Neon/MySQL variants",
+      "95+ Lighthouse performance on landing"
+    ],
+    "image": "/Url_Shortner.png",
+    "problem": "Long URLs and unreliable free hosts made links unstable for users.",
+    "solution": "Built a secure shortlink service with token auth and robust DB.",
+    "impact": "Handled 100k redirects/month with <50ms p95 in-region."
+  },
+
+  {
+  "slug": "ai-astrologer",
+  "title": "AI Astrologer",
+  "summary": "Full-stack AI-powered astrology platform using React and Spring Boot, featuring JWT authentication, Dockerized deployment, and MySQL integration.",
+  "tags": ["React", "Spring Boot", "Docker","GitHub"],
+  "links": {
+    "demo": "https://astroaiastro.netlify.app/",
+    "code": "https://github.com/you/url-shortener"
+  },
+  "highlights": [
+    "JWT-secured authentication for personalized astrology results",
+    "Fully Dockerized deployment on Render; supports both Neon and MySQL DB backends",
+    "AI-driven astrological predictions with >95 Lighthouse performance"
+  ],
+  "image": "/AI_Astro.png",
+  "problem": "Traditional astrology sites lack strong authentication and frequently expose user data to risks or lose reliability under high load.",
+  "solution": "Designed an AI-powered astrology platform with JWT token authentication, robust CORS policies, and cloud-friendly architecture for low-latency, secure results.",
+  "impact": "Served thousands of personalized AI predictions monthly with over 95% uptime and sub-100ms response time in-region."
+},
+{
+  "slug": "hotel-management",
+  "title": "Hotel Management System",
+  "summary": "End-to-end hotel management solution with React frontend, Spring Boot backend, secure authentication, and cloud-ready deployment.",
+  "tags": ["React", "Spring Boot", "Docker", "MySQL"],
+  "links": {
+    "demo": "https://hotelmanagerpro.netlify.app/",
+    "code": "https://github.com/you/hotel-management-system"
+  },
+  "highlights": [
+    "Role-based admin, staff, and guest dashboards with JWT auth",
+    "Fully Dockerized; deployment ready for Render/AWS/Heroku",
+    "Live room booking, real-time availability, and billing modules"
+  ],
+  "image": "/Hotelimage.png",
+  "problem": "Manual hotel operations suffer from double bookings, lost records, and inefficient billing processes.",
+  "solution": "Built a cloud-native hotel management system supporting live room tracking, secured user flows, and robust data management with MySQL.",
+  "impact": "Automated bookings and billing for 500+ users, eliminated double-booking incidents, and enabled 24/7 remote hotel management."
+},
+{
+  "slug": "study-hub",
+  "title": "Study Hub",
+  "summary": "Comprehensive educational hub offering live lectures, quizzes, and study resources tailored for healthcare students and professionals.",
+  "tags": ["React", "Node.js", "WebSocket", "MongoDB", "Tailwind CSS"],
+  "links": {
+    "demo": "https://studyhub.example.com",
+    "code": "/"
+  },
+  "highlights": [
+    "Real-time live lectures with interactive chat and Q&A",
+    "Rich library of curated study materials and quizzes",
+    "Personalized study plans and progress tracking dashboard",
+    "Optimized for performance with responsive design and offline support"
+  ],
+  "image": "/StudyHub.png",
+  "problem": "Students often struggle to find centralized, interactive study platforms focusing on live content and comprehensive resources.",
+  "solution": "Created Study Hub, a real-time educational platform that integrates live video lectures, interactive features, and tailored content accessible anywhere.",
+  "impact": "Empowered hundreds of students by improving engagement and study efficiency with measurable progress tracking and 99.9% uptime."
+},
+{
+  "slug": "ai-healthbot",
+  "title": "AI HealthBot",
+  "summary": "AI-driven health assistant providing symptom checking, health tips, and patient engagement using NLP and machine learning.",
+  "tags": ["React", "Node.js", "TensorFlow", "Express", "MongoDB"],
+  "links": {
+    "demo": "https://know-your-health.netlify.app/",
+    "code": "https://github.com/you/ai-healthbot"
+  },
+  "highlights": [
+    "Natural language processing powered symptom checker",
+    "Personalized health advice and reminders",
+    "Seamless integration with healthcare APIs and EMR systems",
+    "24/7 availability with scalable cloud deployment"
+  ],
+  "image": "/Healthbot.png",
+  "problem": "Patients often lack convenient instant access to reliable initial health guidance and symptom analysis.",
+  "solution": "Built AI HealthBot to offer real-time symptom checking and health advice through conversational UI with advanced AI models.",
+  "impact": "Enabled thousands of users to make informed health decisions and improved engagement with healthcare providers."
+}
+
+
+]

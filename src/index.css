@@ -1,0 +1,95 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body.dark {
+  @apply bg-neutral-950 text-neutral-100;
+}
+
+body {
+  position: relative;
+
+  /* Base gradients for color ambiance */
+  background:
+    radial-gradient(circle at 20% 30%, rgba(99,102,241,0.1), transparent 30%),
+    radial-gradient(circle at 80% 70%, rgba(236,72,153,0.1), transparent 30%),
+    
+    /* Bigger, denser stars / holes */
+    radial-gradient(circle 4px at 5% 10%, rgba(255,255,255,0.9), transparent 100%),
+    radial-gradient(circle 2.8px at 12% 25%, rgba(255,255,255,0.8), transparent 100%),
+    radial-gradient(circle 3.2px at 18% 40%, rgba(255,255,255,0.85), transparent 100%),
+    radial-gradient(circle 1.5px at 22% 60%, rgba(255,255,255,0.7), transparent 100%),
+    radial-gradient(circle 4px at 28% 75%, rgba(255,255,255,0.9), transparent 100%),
+    radial-gradient(circle 1.7px at 35% 15%, rgba(255,255,255,0.8), transparent 100%),
+    radial-gradient(circle 2px at 40% 50%, rgba(255,255,255,0.85), transparent 100%),
+    radial-gradient(circle 1.5px at 48% 70%, rgba(255,255,255,0.7), transparent 100%),
+    radial-gradient(circle 1.8px at 55% 20%, rgba(255,255,255,0.8), transparent 100%),
+    radial-gradient(circle 4px at 62% 40%, rgba(255,255,255,0.85), transparent 100%),
+    radial-gradient(circle 2.6px at 70% 65%, rgba(255,255,255,0.7), transparent 100%),
+    radial-gradient(circle 3.5px at 78% 30%, rgba(255,255,255,0.9), transparent 100%),
+    radial-gradient(circle 1.8px at 85% 50%, rgba(255,255,255,0.8), transparent 100%),
+    radial-gradient(circle 4.2px at 92% 75%, rgba(255,255,255,0.85), transparent 100%);
+
+    
+  background-color: #ffffff;
+  background-repeat: repeat;
+  background-size: cover;
+  @apply text-neutral-900 dark:bg-neutral-950 dark:text-neutral-100 transition-colors;
+}
+
+/* Twinkling overlay with bigger stars */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+
+  background:
+    radial-gradient(circle 1.5px at 10% 15%, rgba(255,255,255,0.5), transparent 100%),
+    radial-gradient(circle 2px at 20% 35%, rgba(255,255,255,0.6), transparent 100%),
+    radial-gradient(circle 1.8px at 30% 50%, rgba(255,255,255,0.55), transparent 100%),
+    radial-gradient(circle 2px at 40% 65%, rgba(255,255,255,0.6), transparent 100%),
+    radial-gradient(circle 1.7px at 50% 20%, rgba(255,255,255,0.5), transparent 100%),
+    radial-gradient(circle 2px at 60% 40%, rgba(255,255,255,0.6), transparent 100%),
+    radial-gradient(circle 1.5px at 70% 55%, rgba(255,255,255,0.5), transparent 100%),
+    radial-gradient(circle 2px at 80% 75%, rgba(255,255,255,0.6), transparent 100%);
+  
+  filter: blur(1.2px);
+  opacity: 0.85;
+  animation: twinkle 12s ease-in-out infinite alternate;
+  mix-blend-mode: screen;
+  z-index: 0;
+}
+
+@keyframes twinkle {
+  0% { transform: translate(0,0) scale(1); opacity: 0.8; }
+  50% { transform: translate(1px,1px) scale(1.05); opacity: 1; }
+  100% { transform: translate(0,0) scale(1); opacity: 0.8; }
+}
+
+/* Light mode tweaks */
+@media (prefers-color-scheme: light) {
+  body {
+    background-color: #ffffff;
+  }
+
+  body::before {
+    filter: blur(1px);
+  }
+}
+
+.typing-cursor {
+  display: inline-block;
+  width: 1ch;
+  animation: blink 1s step-start infinite;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
