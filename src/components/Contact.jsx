@@ -28,7 +28,7 @@ export default function Contact() {
         <link rel="canonical" href="https://yourdomain.com/contact" />
       </Helmet>
 
-      <section className="min-h-screen flex flex-col items-center justify-center bg-gradient-to-br from-neutral-950 via-neutral-900 to-neutral-950 px-4 py-20">
+      <section className="min-h-screen flex flex-col items-center justify-center bg-gradient-to-br px-4 py-20">
         <motion.div
           initial={{ opacity: 0, y: 25 }}
           animate={{ opacity: 1, y: 0 }}
