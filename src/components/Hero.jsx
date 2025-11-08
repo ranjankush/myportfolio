@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
-import resume from "../assets/ranjan_java_resume.pdf";
+import resume from "../assets/ranjan_resume.pdf";
 
 
 export default function Hero() {
