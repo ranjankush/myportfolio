@@ -6,7 +6,7 @@
     "tags": ["React", "Spring Boot", "Docker", "MySQL"],
     "links": {
       "demo": "https://shortmedot.netlify.app/",
-      "code": "https://github.com/you/url-shortener"
+      "code": "/"
     },
     "highlights": [
       "3h JWT rotation and CORS-hardened API gateway",
@@ -26,7 +26,7 @@
   "tags": ["React", "Spring Boot", "Docker","GitHub"],
   "links": {
     "demo": "https://astroaiastro.netlify.app/",
-    "code": "https://github.com/you/url-shortener"
+    "code": "/"
   },
   "highlights": [
     "JWT-secured authentication for personalized astrology results",
@@ -45,7 +45,7 @@
   "tags": ["React", "Spring Boot", "Docker", "MySQL"],
   "links": {
     "demo": "https://hotelmanagerpro.netlify.app/",
-    "code": "https://github.com/you/hotel-management-system"
+    "code": "/"
   },
   "highlights": [
     "Role-based admin, staff, and guest dashboards with JWT auth",
@@ -84,7 +84,7 @@
   "tags": ["React", "Node.js", "TensorFlow", "Express", "MongoDB"],
   "links": {
     "demo": "https://know-your-health.netlify.app/",
-    "code": "https://github.com/you/ai-healthbot"
+    "code": "/"
   },
   "highlights": [
     "Natural language processing powered symptom checker",

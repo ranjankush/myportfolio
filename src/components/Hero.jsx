@@ -90,7 +90,7 @@ export default function Hero() {
         </button>
 
         <a
-          href="mailto:luvranjan030@gmail.com"
+          href="mailto:raazkush028@gmail.com"
           className="px-6 py-3 border border-gray-300 dark:border-gray-700 rounded-lg font-medium 
                      hover:bg-gray-100 dark:hover:bg-neutral-800 transition-colors"
         >

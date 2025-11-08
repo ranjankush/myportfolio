@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Helmet } from "@dr.pogodin/react-helmet";
 import { motion } from "framer-motion";
 import { FaLinkedinIn, FaGithub } from "react-icons/fa";
+import emailjs from "@emailjs/browser";
 
 export default function Contact() {
   const [form, setForm] = useState({ name: "", email: "", message: "" });
@@ -12,9 +13,26 @@ export default function Contact() {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    // In production, send the form using fetch/EmailJS/email API, then:
-    setSent(true);
-    setForm({ name: "", email: "", message: "" });
+
+    emailjs
+      .send(
+        "service_bjcgzcd",      // example: service_xa12b3c
+        "template_3fiisqt",     // example: template_k9v4d7q
+        {
+          name: form.name,
+          email: form.email,
+          message: form.message,
+        },
+        "A7_XE8UVooqzdOzUd"       // example: 6faRANDOMKEYt3
+      )
+      .then(() => {
+        setSent(true);
+        setForm({ name: "", email: "", message: "" });
+      })
+      .catch((error) => {
+        console.error("Email error:", error);
+        alert("Failed to send message. Try again.");
+      });
   };
 
   return (
@@ -41,10 +59,10 @@ export default function Contact() {
           <p className="mb-6 text-gray-600 dark:text-gray-300">
             Email:{" "}
             <a
-              href="mailto:luvranjan030@gmail.com"
+              href="mailto:raazkush028@gmail.com"
               className="underline hover:text-indigo-600"
             >
-              luvranjan030@gmail.com
+              raazkush028@gmail.com
             </a>
           </p>
 
