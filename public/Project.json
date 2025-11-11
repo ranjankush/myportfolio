@@ -44,7 +44,7 @@
   "summary": "End-to-end hotel management solution with React frontend, Spring Boot backend, secure authentication, and cloud-ready deployment.",
   "tags": ["React", "Spring Boot", "Docker", "MySQL"],
   "links": {
-    "demo": "https://hotelmanagerpro.netlify.app/",
+    "demo": "https://tajresort.netlify.app/",
     "code": "/"
   },
   "highlights": [
@@ -63,7 +63,7 @@
   "summary": "Comprehensive educational hub offering live lectures, quizzes, and study resources tailored for healthcare students and professionals.",
   "tags": ["React", "Node.js", "WebSocket", "MongoDB", "Tailwind CSS"],
   "links": {
-    "demo": "https://studyhub.example.com",
+    "demo": "https://studyhub.com",
     "code": "/"
   },
   "highlights": [
