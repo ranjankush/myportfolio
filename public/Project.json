@@ -63,7 +63,7 @@
   "summary": "Comprehensive educational hub offering live lectures, quizzes, and study resources tailored for healthcare students and professionals.",
   "tags": ["React", "Node.js", "WebSocket", "MongoDB", "Tailwind CSS"],
   "links": {
-    "demo": "https://studyhub.com",
+    "demo": "https://studyhub-4u.netlify.app/",
     "code": "/"
   },
   "highlights": [
